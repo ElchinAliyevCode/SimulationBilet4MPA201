@@ -17,4 +17,7 @@ public class SimulationDbContext : IdentityDbContext<AppUser>
         base.OnModelCreating(builder);
     }
 
+    public DbSet<Employee> Employees { get; set; }
+    public DbSet<Position> Positions { get; set; }
+
 }
